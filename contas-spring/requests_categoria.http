@@ -1,0 +1,19 @@
+GET http://localhost:8080/categoria
+
+###
+
+GET http://localhost:8080/categoria/1
+
+### 
+
+DELETE http://localhost:8080/categoria/2
+
+###
+
+POST http://localhost:8080/categoria
+Content-Type: application/json
+
+{
+  "nome": "Cozinha",
+  "desconto": 0.2
+}

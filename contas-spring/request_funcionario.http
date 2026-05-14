@@ -1,0 +1,26 @@
+### Get all Funcionario
+GET http://localhost:8080/funcionario
+
+### Get Funcionario by ID
+GET http://localhost:8080/funcionario/1
+
+### Create new Funcionario
+POST http://localhost:8080/funcionario
+Content-Type: application/json
+
+{
+  "nome": "Elma Maria",
+  "telefone": "21924692469"
+}
+
+### Update Funcionario
+PUT http://localhost:8080/funcionario/2
+Content-Type: application/json
+
+{
+  "nome": "Ana Maria",
+  "telefone": "67900000002"
+}
+
+### Delete Funcionario
+DELETE http://localhost:8080/funcionario/1

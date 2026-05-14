@@ -1,0 +1,24 @@
+GET http://localhost:8080/produto
+
+###
+
+GET http://localhost:8080/produto/3
+
+### 
+
+DELETE http://localhost:8080/produto/2
+
+###
+
+POST http://localhost:8080/produto
+Content-Type: application/json
+
+{
+  "nome": "Batata Frita",
+  "preco": 11.5,
+  "categoria": {
+    "id": 1,
+    "nome": "Cozinha",
+    "desconto": 0.2
+  }
+}
